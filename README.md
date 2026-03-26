@@ -64,6 +64,10 @@ npm run build
 
 This project is ready to deploy on [Netlify](https://netlify.com) or any static hosting platform. Set the `API_KEY` environment variable in your hosting dashboard.
 
+## Live Demo
+
+[https://signalhire0001.netlify.app/](https://signalhire0001.netlify.app/)
+
 ## License
 
 MIT
